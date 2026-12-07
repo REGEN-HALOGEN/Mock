@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>io.github.regen-halogen</groupId>
     <artifactId>hadoop3v</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
     <name>hadoop3v</name>
     <description>The hadoop3v terminal tool for hadoop documentation.</description>
     <url>https://github.com/REGEN-HALOGEN/Mock/tree/main/maven-central</url>

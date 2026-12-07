@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hadoop3v"
+version = "1.1.0"
+description = "The hadoop3v terminal tool for hadoop documentation."
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+hadoop3v = "hadoop3v:main"
+
+[tool.setuptools.package-data]
+hadoop3v = ["bdav.txt.b64"]
