@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "javalinter"
+version = "1.0.0"
+description = "A docuumentaion for a proposed java linter tool"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+javalinter = "javalinter:main"
+
+[tool.setuptools.package-data]
+javalinter = ["super.txt.b64"]
